@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Design tokens ported from the prototype (Dumri Prototype.dc.html). */
+:root {
+  --bgA: #000;
+  --bgB: #111827;
+  --bgC: #1f2937;
+  --card: rgba(17, 24, 39, 0.9);
+  --bd: #1e3a8a;
+  --bd2: rgba(30, 58, 138, 0.55);
+  --tx: #ffffff;
+  --tx2: #93c5fd;
+  --mut: #64748b;
+  --txb: #e5e7eb;
+  --inp: rgba(15, 23, 42, 0.85);
+  --ph: repeating-linear-gradient(45deg, #0f172a, #0f172a 8px, #172554 8px, #172554 16px);
+}
+
+body.light {
+  --bgA: #dbe4f0;
+  --bgB: #f1f5f9;
+  --bgC: #e0e7ff;
+  --card: rgba(255, 255, 255, 0.94);
+  --bd: #bfdbfe;
+  --bd2: #dbeafe;
+  --tx: #0f172a;
+  --tx2: #1d4ed8;
+  --mut: #64748b;
+  --txb: #334155;
+  --inp: #fff;
+  --ph: repeating-linear-gradient(45deg, #e2e8f0, #e2e8f0 8px, #dbeafe 8px, #dbeafe 16px);
+}
+
+body {
+  margin: 0;
+  font-family: "Prompt", sans-serif;
+  color: var(--tx);
+  background: linear-gradient(135deg, var(--bgA) 0%, var(--bgB) 55%, var(--bgC) 100%);
+  min-height: 100vh;
+}
+
+@keyframes toastIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes spin { to { transform: rotate(360deg); } }
